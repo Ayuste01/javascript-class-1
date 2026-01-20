@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .sombra {
+        box-shadow: 10px 10px 5px 0px;
+      }
+      .cuadro {
+        border: 1px solid black;
+        width: 250px;
+        height: 150px;
+      }
+      .fondo{
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sesión 1 JS</h1>
+    <div class="cuadro sombra"></div>
+    <script>
+      console.log("Hola Mundo!");
+      document.write("Hola Gavascrip");
+      document.write("<h1>Titulo</h1>");
+      let miNombre = "Alegandro";
+      // let nombre_variable="input variable"
+      document.write(miNombre);
+      console.log(miNombre);
+      document.write("hola " + miNombre);
+      document.write("<br>");
+      document.write("hola" + " " + miNombre);
+      let div = document.querySelector(".cuadro");
+      // sleccionar div "cuadro"
+      console.log(div);
+      // console.log(div.classList)
+      // Muestra las clases
+      div.classList.remove("sombra")
+      div.classList.add("fondo")
+      // Javascript es un pepino
+    </script>
+  </body>
+</html>
